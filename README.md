@@ -1,70 +1,64 @@
 <div align="center">
 
 # Taha Can Tunç
-### Embedded Systems • IoT • Linux
+### Systems • Embedded & IoT • Rust & C/C++ • Linux
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-1D1D1F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nothingmantr.github.io/Taha-Can-Tunc/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taha-can-tun%C3%A7-454313275/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1e293b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nothingmantr.github.io/Taha-Can-Tunc/)
-[![Contact](https://img.shields.io/badge/Contact-tcttaha@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tcttaha@gmail.com)
+[![Email](https://img.shields.io/badge/Email-tcttaha@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tcttaha@gmail.com)
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
-Student at Manisa Celal Bayar University studying Mechatronics. Interested in embedded development (C/C++, Python), microcontrollers, sensor integration, and open-source Linux desktop utilities.
+Mechatronics Program student at **Manisa Celal Bayar University (MCBÜ)**, **Deneyap Türkiye** graduate, and licensed **UAV-1 / UAV-2** commercial drone pilot. I build real-time systems software in **Rust** and **C/C++**, embedded **IoT & Edge AI** hardware, privacy-first web applications, and open-source **Linux / Wayland** desktop utilities.
 
-- 🌐 **Portfolio & Showcases:** [**nothingmantr.github.io/Taha-Can-Tunc**](https://nothingmantr.github.io/Taha-Can-Tunc/)
+- 🌐 **Portfolio & Multidisciplinary Showcase:** [nothingmantr.github.io/Taha-Can-Tunc](https://nothingmantr.github.io/Taha-Can-Tunc/)
 - 💬 **Connect:** [LinkedIn](https://www.linkedin.com/in/taha-can-tun%C3%A7-454313275/) • [Email](mailto:tcttaha@gmail.com)
 
 ---
 
-### 🛠️ Technologies & Tools
+### Technologies & Tools
 
 <div align="center">
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,matlab,bash,arduino,linux,git,github,vscode&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=rust,cpp,c,python,ts,matlab,bash,arduino,linux,git,github,vscode&theme=dark" alt="Tech Stack" />
 </a>
 
 <br/><br/>
 
-| Area | Technologies |
+| Domain | Technologies |
 | :--- | :--- |
-| **Languages** | C++, C, Python, MATLAB, Bash |
-| **Hardware & Embedded** | Arduino, Deneyap Board, Sensor Integration |
-| **CAD & 3D Modeling** | SolidWorks, Fusion 360, Tinkercad, Blender |
-| **Environment & Tools** | Linux (Arch / Omarchy), Git, GitHub, VS Code |
+| **Languages** | Rust, C, C++, Python, TypeScript, MATLAB, Bash |
+| **Embedded & Hardware** | Deneyap Board (ESP32), ESP32-CAM Edge AI, Arduino, Sensor Integration, RF Telemetry |
+| **CAD & Simulation** | SolidWorks, Fusion 360, Blender, MATLAB / Simulink, FDM 3D Printing |
+| **Systems & Infrastructure** | Linux (Arch / Omarchy, Wayland), SQLite WAL/FTS5, WebRTC, Git & GitHub Actions |
 
 </div>
 
 ---
 
-### 🚀 Projects
+### Featured Projects
 
 <div align="center">
 
-| Project | Description | Links |
-| :--- | :--- | :---: |
-| 🌱 **Plantelligence** | Smart greenhouse and automated plant care platform using IoT sensors & Deneyap Board. | [Live Demo](https://nothingmantr.github.io/Plantelligence/) • [Repo](https://github.com/NothingManTR/Plantelligence) |
-| 🐧 **omadock & island** | Minimalist application dock and launcher menus built for Linux desktop. | [omadock](https://github.com/NothingManTR/omadock) • [island](https://github.com/NothingManTR/island) |
-| 💬 **AnonChat** | Real-time anonymous messaging application. | [Repo](https://github.com/NothingManTR/AnonChat) |
-| 🌐 **Personal Portfolio** | Apple HIG inspired personal website showcasing background and projects. | [Live Site](https://nothingmantr.github.io/Taha-Can-Tunc/) • [Repo](https://github.com/NothingManTR/Taha-Can-Tunc) |
+| Project | Stack | Summary | Links |
+| :--- | :--- | :--- | :---: |
+| 🛰️ **Project Sentinel (`argus-osint`)** | Rust • Ratatui • SQLite • MCP | Single-binary real-time C4ISR OSINT & SIGINT workstation (ADS-B, AIS, KiwiSDR, SGP4, Leaflet map & 18-tool MCP server). | [Repo](https://github.com/NothingManTR/project-sentinel) |
+| 🌱 **Plantelligence** | ESP32 • Edge AI • CAD/STL | TÜBİTAK 2209-B autonomous smart pot & industrial greenhouse system with 3-channel NPK dosing and leaf pathology detection. | [Live](https://nothingmantr.github.io/Plantelligence/) • [Repo](https://github.com/NothingManTR/Plantelligence) |
+| 🔒 **AnonChat** | TypeScript • AES-256-GCM • WebRTC | Zero-data, RAM-only end-to-end encrypted anonymous chat, ephemeral voice & Nostr matchmaking running statically on GitHub Pages. | [Live](https://nothingmantr.github.io/AnonChat/) • [Repo](https://github.com/NothingManTR/AnonChat) |
+| 🌐 **Personal Portfolio** | HTML • Tailwind • EN/TR | Multidisciplinary showcase covering C4ISR, guidance simulation, embedded IoT, cryptography, and Linux systems. | [Live](https://nothingmantr.github.io/Taha-Can-Tunc/) • [Repo](https://github.com/NothingManTR/Taha-Can-Tunc) |
 
 </div>
 
 ---
 
-### 📊 GitHub Activity & Contributions
+### GitHub Activity
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=NothingManTR&show_icons=true&theme=github_dark&hide_border=false" alt="NothingManTR's GitHub Stats" height="165" />
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NothingManTR&layout=compact&theme=github_dark&hide_border=false" alt="Top Languages" height="165" />
-
-<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=NothingManTR&theme=dark&hide_border=false" alt="GitHub Streak" />
 
@@ -82,5 +76,5 @@ Student at Manisa Celal Bayar University studying Mechatronics. Interested in em
 ---
 
 <div align="center">
-  <sub>Taha Can Tunç</sub>
+  <sub>Taha Can Tunç — Manisa / Istanbul, Türkiye</sub>
 </div>
