@@ -13,7 +13,7 @@
 
 ### About Me
 
-Mechatronics Program student at **Manisa Celal Bayar University (MCBÜ)**, **Deneyap Türkiye** graduate, and licensed **UAV-1 / UAV-2** commercial drone pilot. I build real-time systems software in **Rust** and **C/C++**, embedded **IoT & Edge AI** hardware, privacy-first web applications, and open-source **Linux / Wayland** desktop utilities.
+Mechatronics (Eng) Program student at **Manisa Celal Bayar University (MCBÜ)**, **Deneyap Türkiye** graduate, and licensed **UAV-1 / UAV-2** commercial drone pilot. I build real-time systems software in **Rust** and **C/C++**, embedded **IoT & Edge AI** hardware, privacy-first web applications, and open-source **Linux / Wayland** desktop utilities.
 
 - 🌐 **Portfolio & Multidisciplinary Showcase:** [nothingmantr.github.io/Taha-Can-Tunc](https://nothingmantr.github.io/Taha-Can-Tunc/)
 - 💬 **Connect:** [LinkedIn](https://www.linkedin.com/in/taha-can-tun%C3%A7-454313275/) • [Email](mailto:tcttaha@gmail.com)
